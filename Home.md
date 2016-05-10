@@ -89,12 +89,12 @@ CLA example:
 `-version   "app version"`  
 `==================================================`  
 
-**Output for   _testParser.parseAndExecute( "-color 100 5 255 -file \"hi all.txt\"" );_  :**
+**Output for     _testParser.parseAndExecute( "-color 100 5 255 -file \"hi all.txt\"" );_    :**
 
-`Loading file "hi all.txt"  `
+`Loading file "hi all.txt"`  
 `Set color to R:100,G:5,B:255  `
 
-**Output for   _testParser.parseAndExecute( "-echo; p1 p2 p3 p4 -color 0 0 0" );_  :**
+**Output for     _testParser.parseAndExecute( "-echo; p1 p2 p3 p4 -color 0 0 0" );_    :**
 
 `p1,p2,p3,p4`  
 `Set color to R:0,G:0,B:0`  
